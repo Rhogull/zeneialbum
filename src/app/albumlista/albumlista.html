@@ -1,0 +1,38 @@
+<!--
+  Név: [Ide írd a neved]
+  Csoport: [Ide írd a csoportod]
+  Készítés dátuma: 2026. 12. 08.
+-->
+<h1 id="albumok-cim">Albumok</h1>
+
+<div class="table-container" role="region" aria-labelledby="albumok-cim" tabindex="0">
+  <table aria-labelledby="albumok-cim">
+    <thead>
+      <tr>
+        <th scope="col">Előadó</th>
+        <th scope="col">Album címe</th>
+        <th scope="col">Kiadás éve</th>
+        <th scope="col">Műfaj</th>
+        <th scope="col">Hossz</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (album of albumok; track album.cim) {
+        <tr>
+          <td>{{ album.eloado }}</td>
+          <td>
+            {{ album.cim }}
+            @if (album.hossz > 50) {
+              <span class="double-album">Dupla album</span>
+            }
+          </td>
+          <td>{{ album.ev }}</td>
+          <td>{{ album.mufaj }}</td>
+          <td>{{ album.hossz }} perc</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
+
+<p class="total">Összes hossz <strong>{{ osszHossz }} perc</strong></p>

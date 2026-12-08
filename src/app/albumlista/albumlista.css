@@ -1,0 +1,58 @@
+/*
+ * Név: [Ide írd a neved]
+ * Csoport: [Ide írd a csoportod]
+ * Készítés dátuma: 2026. 12. 08.
+ */
+
+.table-container {
+  overflow-x: auto;
+  border: 1px solid #bbd7e0;
+  border-radius: 0.75rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 39rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.8rem 1rem;
+}
+
+thead {
+  background: #cbeaf4;
+}
+
+tbody tr {
+  background: #f5fbfd;
+  border-top: 1px solid #d5e8ee;
+}
+
+tbody tr:nth-child(even) {
+  background: #e9f6fa;
+}
+
+td:last-child,
+th:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.double-album {
+  display: inline-block;
+  margin-inline-start: 0.25rem;
+  padding: 0.125rem 0.4rem;
+  border-radius: 0.25rem;
+  background: #a3213a;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.total {
+  margin-block: 1rem 0;
+}

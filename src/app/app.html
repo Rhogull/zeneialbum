@@ -1,0 +1,20 @@
+<!--
+  Név: [Ide írd a neved]
+  Csoport: [Ide írd a csoportod]
+  Készítés dátuma: 2026. 12. 08.
+-->
+<header class="site-header">
+  <div class="page-width header-content">
+    <a class="brand" routerLink="/">Zenei albumok</a>
+    <nav aria-label="Fő navigáció">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+        ariaCurrentWhenActive="page">Kezdőlap</a>
+      <a routerLink="/albumok" routerLinkActive="active" ariaCurrentWhenActive="page">Albumok</a>
+      <a routerLink="/about" routerLinkActive="active" ariaCurrentWhenActive="page">Névjegy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-width">
+  <router-outlet></router-outlet>
+</main>

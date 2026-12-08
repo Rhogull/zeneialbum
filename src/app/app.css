@@ -1,0 +1,55 @@
+/*
+ * Név: [Ide írd a neved]
+ * Csoport: [Ide írd a csoportod]
+ * Készítés dátuma: 2026. 12. 08.
+ */
+
+.page-width {
+  width: min(100% - 2rem, 66rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  background: #102b38;
+  color: #fff;
+}
+
+.header-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1.5rem;
+  padding-block: 0.65rem;
+}
+
+.brand {
+  color: inherit;
+  font-size: 1.125rem;
+  font-weight: 750;
+  padding-block: 0.45rem;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+nav a {
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.35rem;
+  color: #e4f6fb;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+  background: #24566a;
+  color: #fff;
+}
+
+main {
+  padding-block: clamp(2rem, 6vw, 4rem);
+}

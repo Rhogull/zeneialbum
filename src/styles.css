@@ -1,0 +1,55 @@
+/*
+ * Név: [Ide írd a neved]
+ * Csoport: [Ide írd a csoportod]
+ * Készítés dátuma: 2026. 12. 08.
+ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f9fbfc;
+  color: #162e3a;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+p {
+  max-width: 60ch;
+}
+
+:focus-visible {
+  outline: 2px solid #1681a6;
+  outline-offset: 3px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 0.4rem;
+  background: #17637b;
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #104c60;
+}
+
+dt {
+  font-weight: 650;
+}
+
+dd {
+  margin: 0 0 0.9rem;
+}
